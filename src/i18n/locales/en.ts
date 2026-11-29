@@ -43,8 +43,8 @@ export default {
     eyebrow: 'About',
     title: 'About Me',
     p1: "I'm Tuning-Luna, a Computer Science student at Hefei University of Technology (HFUT), XuanCheng campus.",
-    p2: "I enjoy tinkering with technology and writing code: I turn coursework, labs and study notes into open-source projects (e.g. HFUT_XC_Study_Things), and build scrapers, reverse-engineering tools and full-stack apps along the way. I believe in “Always Learning, Always Building” — code is the closest thing to magic.",
-    focusTitle: 'What I focus on',
+    p2: "Curious about technology, interested in how things work, and always happy to build something useful. I code for fun, explore ideas through practice, and share what I find along the way.",
+    focusTitle: 'What I focus on', 
     focus: [
       'Web Full-stack',
       'Scraping & Reverse Engineering',
