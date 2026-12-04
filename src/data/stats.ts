@@ -9,11 +9,11 @@
  */
 
 /** ISO date the snapshots below (and contributions.ts) were retrieved. */
-export const snapshotDate = '2026-12-03'
+export const snapshotDate = '2026-12-04'
 
 export const profileStats = {
   /** Sum of stars across non-fork public repositories. */
-  totalStars: 158,
+  totalStars: 160,
   publicRepos: 29,
   followers: 18,
   /** Total commit contributions (GitHub profile contribution graph), 2023–2026. */
