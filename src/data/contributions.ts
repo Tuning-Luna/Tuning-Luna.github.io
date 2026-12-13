@@ -1,6 +1,6 @@
 /**
- * GitHub contribution calendar snapshot (last 12 months, 2025-12-07 → 2026-12-12),
- * retrieved 2026-12-12 via the GraphQL contributionsCollection API
+ * GitHub contribution calendar snapshot (last 12 months, 2025-12-14 → 2026-12-13),
+ * retrieved 2026-12-13 via the GraphQL contributionsCollection API
  * (npm run stats:fetch regenerates it).
  *
  * Weeks are column-major like GitHub's graph: weeks[i] is a Sun-Sat column.
@@ -10,19 +10,10 @@
 import type { ContributionDay } from '../types'
 
 export const contributionCalendar = {
-  retrievedAt: '2026-12-12',
+  retrievedAt: '2026-12-13',
   /** Contributions inside the calendar window. */
   total: 1070,
   weeks: [
-  [
-    { date: '2025-12-07', count: 1, level: 1 },
-    { date: '2025-12-08', count: 5, level: 3 },
-    { date: '2025-12-09', count: 1, level: 1 },
-    { date: '2025-12-10', count: 7, level: 4 },
-    { date: '2025-12-11', count: 1, level: 1 },
-    { date: '2025-12-12', count: 1, level: 1 },
-    { date: '2025-12-13', count: 0, level: 0 },
-  ],
   [
     { date: '2025-12-14', count: 2, level: 2 },
     { date: '2025-12-15', count: 0, level: 0 },
@@ -490,6 +481,9 @@ export const contributionCalendar = {
     { date: '2026-12-10', count: 0, level: 0 },
     { date: '2026-12-11', count: 0, level: 0 },
     { date: '2026-12-12', count: 0, level: 0 },
+  ],
+  [
+    { date: '2026-12-13', count: 0, level: 0 },
   ],
   ] as ContributionDay[][],
 } as const
