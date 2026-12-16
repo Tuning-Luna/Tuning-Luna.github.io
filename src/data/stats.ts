@@ -9,7 +9,7 @@
  */
 
 /** ISO date the snapshots below (and contributions.ts) were retrieved. */
-export const snapshotDate = '2026-12-15'
+export const snapshotDate = '2026-12-16'
 
 export const profileStats = {
   /** Sum of stars across non-fork public repositories. */
