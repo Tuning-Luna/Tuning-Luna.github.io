@@ -14,13 +14,14 @@
 import type { RepoStat } from '../types'
 
 /** ISO date this snapshot was retrieved. */
-export const repoStatsDate = '2026-12-17'
+export const repoStatsDate = '2026-12-18'
 
 export const repoStats = {
   'HFUT_XC_Study_Things': { stars: 125, forks: 6, language: 'C++', archived: false },
   'Tuning-Luna.github.io': { stars: 1, forks: 0, language: 'TypeScript', archived: false },
   'address-book-manage-system': { stars: 0, forks: 0, language: 'C++', archived: false },
   'anzhiku': { stars: 0, forks: 0, language: 'JavaScript', archived: false },
+  'blog': { stars: 0, forks: 0, language: 'JavaScript', archived: false },
   'chaoxing-quiz-html-parser': { stars: 0, forks: 0, language: 'Python', archived: false },
   'class-quiz-system': { stars: 1, forks: 0, language: 'C++', archived: false },
   'github-avatar-generator': { stars: 14, forks: 1, language: 'JavaScript', archived: false },
