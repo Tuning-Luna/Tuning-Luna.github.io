@@ -25,3 +25,4 @@ design-system/
 *.njsproj
 *.sln
 *.sw?
+/.workbuddy-ai
