@@ -9,10 +9,17 @@ export function PageViews() {
   return (
     <Section id="page-views" eyebrow={t('pageViews.eyebrow')} title={t('pageViews.title')}>
       <div className="page-views">
+        {/* Intrinsic size of the badge image (408×150, theme=original-new): lets
+            the browser reserve the aspect ratio before the third-party image
+            arrives, so the widgets rail does not grow after load (layout shift,
+            and a `/#section` deep link that would otherwise land ~90px low on
+            mobile). */}
         <img
           className="page-views__badge"
           src={profile.pageViewsUrl}
           alt={t('pageViews.alt')}
+          width={408}
+          height={150}
           loading="lazy"
           referrerPolicy="no-referrer"
           onError={(e) => {
