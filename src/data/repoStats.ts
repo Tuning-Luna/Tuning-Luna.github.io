@@ -14,7 +14,7 @@
 import type { RepoStat } from '../types'
 
 /** ISO date this snapshot was retrieved. */
-export const repoStatsDate = '2026-12-19'
+export const repoStatsDate = '2026-12-20'
 
 export const repoStats = {
   'HFUT_XC_Study_Things': { stars: 125, forks: 6, language: 'C++', archived: false },
