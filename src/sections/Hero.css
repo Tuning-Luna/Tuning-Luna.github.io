@@ -56,10 +56,18 @@
   margin-top: var(--md-sys-spacing-lg);
 }
 
-/* Compact buttons for the narrow sidebar. All three share the same width —
-   the primary CTA on its own row, the two tonal contact buttons side by side
-   below it. */
+/* Compact buttons for the narrow sidebar: two per row, equal width. */
 .hero__actions .m3-button {
   padding-inline: var(--md-sys-spacing-md);
   width: calc((100% - var(--md-sys-spacing-sm)) / 2);
+}
+
+/* Single-column fallback (≤1200px, see theme/layout.css): the hero is no longer
+   a 360px rail, so cap the action grid at roughly the rail's content width
+   instead of letting eight buttons stretch across the page. */
+@media (max-width: 1200px) {
+  .hero__actions {
+    width: 100%;
+    max-width: 360px;
+  }
 }
