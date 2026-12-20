@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { AppBar } from './components/AppBar'
 import { Footer } from './components/Footer'
@@ -16,6 +17,29 @@ import { TechStack } from './sections/TechStack'
 export default function App() {
   const { t } = useTranslation()
   useScrollReveal()
+
+  // Deep links (e.g. /#projects) arrive before React has mounted the sections,
+  // so the browser's own fragment scroll has nothing to scroll to and the page
+  // stays at the top. Once the sections exist, perform the jump ourselves.
+  // `scrollIntoView` honours `scroll-padding-top` (base.css), so the heading
+  // still clears the sticky app bar; `instant` skips the CSS smooth-scroll.
+  useEffect(() => {
+    const raw = window.location.hash.slice(1)
+    if (!raw) return
+    let id = raw
+    try {
+      id = decodeURIComponent(raw)
+    } catch {
+      // Malformed escape sequence — fall back to the raw fragment.
+    }
+    const target = document.getElementById(id)
+    if (!target) return
+    // Wait one frame so layout is settled before measuring the target offset.
+    const frame = requestAnimationFrame(() => {
+      target.scrollIntoView({ behavior: 'instant', block: 'start' })
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [])
 
   return (
     <>
