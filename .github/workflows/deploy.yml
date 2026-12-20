@@ -6,12 +6,14 @@
 # Follows the official Vite deployment guide (https://vite.dev/guide/static-deploy)
 # and the GitHub Pages Actions (configure-pages / upload-pages-artifact / deploy-pages).
 #
-# EVERY run (push to main, daily schedule, manual dispatch) first refreshes the
+# EVERY run (push to main, weekly schedule, manual dispatch) first refreshes the
 # GitHub stats snapshots (src/data/stats.ts + src/data/contributions.ts +
 # src/data/repoStats.ts via `npm run stats:fetch`) and commits them back to main
 # when they changed, so star/follower/contribution numbers — and the per-repo
 # stars/language/archived flags shown on the project cards — are current on
-# every deploy. Pushes made with the workflow's GITHUB_TOKEN never re-trigger
+# every deploy. The schedule is weekly rather than daily on purpose: the data
+# snapshot is not live, and a daily refresh turned most of the commit history
+# into bot noise. Pushes made with the workflow's GITHUB_TOKEN never re-trigger
 # workflows, so there is no loop.
 
 name: Deploy to GitHub Pages
@@ -20,9 +22,10 @@ on:
   push:
     branches: [main]
   schedule:
-    # Daily at 16:23 UTC = 00:23 Asia/Shanghai (next day). Minute 23 avoids
-    # GitHub's top-of-hour cron congestion.
-    - cron: '23 16 * * *'
+    # Weekly, Sunday 16:23 UTC = Monday 00:23 Asia/Shanghai. Minute 23 avoids
+    # GitHub's top-of-hour cron congestion. Pushes and manual dispatches still
+    # refresh the snapshots on demand.
+    - cron: '23 16 * * 0'
   workflow_dispatch:
 
 # Allow only one concurrent deployment, cancel any run queued while one is running.
