@@ -15,7 +15,7 @@ export const profile = {
   bilibiliUrl: 'https://space.bilibili.com/416066123',
   blogUrl: 'https://tuning-luna.github.io/blog/',
   /** Page-view counter badge (count.getloli.com, Cloudflare-protected). */
-  pageViewsUrl: 'https://count.getloli.com/get/@Tuning-Luna?theme=rule34',
+  pageViewsUrl: 'https://count.getloli.com/get/@Tuning-Luna?theme=original-new&padding=6&darkmode=auto',
   spotifyUid: '31d6ybszeq4mxs3khxyautsuexty',
   avatarUrl: 'https://github.com/Tuning-Luna.png?size=256',
   /** GitHub profile bio. */
