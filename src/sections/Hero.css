@@ -48,27 +48,6 @@
   margin-top: var(--md-sys-spacing-sm);
 }
 
-/* Compact stats strip between the bio and the action buttons. */
-.hero__stats {
-  display: flex;
-  align-items: center;
-  margin-top: var(--md-sys-spacing-lg);
-}
-
-.hero__stats .m3-stat {
-  flex: 1;
-  padding-inline: var(--md-sys-spacing-md);
-}
-
-.hero__stats .m3-stat + .m3-stat {
-  border-left: 1px solid var(--md-glass-border);
-}
-
-/* Keep each stat label on a single line. */
-.hero__stats .m3-stat__label {
-  white-space: nowrap;
-}
-
 .hero__actions {
   display: flex;
   flex-wrap: wrap;

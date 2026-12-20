@@ -9,11 +9,9 @@ import './AppBar.css'
 
 const NAV_ITEMS = [
   { id: 'about', key: 'nav.about' },
-  // { id: 'page-views', key: 'nav.pageViews' },
   { id: 'stack', key: 'nav.stack' },
   { id: 'projects', key: 'nav.projects' },
   { id: 'activity', key: 'nav.activity' },
-  // { id: 'now-playing', key: 'nav.nowPlaying' },
   { id: 'contact', key: 'nav.contact' },
 ] as const
 

@@ -1,9 +1,7 @@
 export default {
   nav: {
     about: '关于',
-    pageViews: '访问量',
     projects: '项目',
-    nowPlaying: '正在播放',
     contact: '联系',
     stack: '技术栈',
     activity: '动态',
@@ -18,11 +16,6 @@ export default {
     ctaSpotify: 'Spotify',
     ctaBilibili: 'Bilibili',
     ctaBlog: '博客',
-    stats: {
-      repos: '公开仓库',
-      stars: 'Star 总数',
-      followers: '关注者',
-    },
   },
   miniPlayer: {
     eyebrow: '音乐',
@@ -44,8 +37,6 @@ export default {
     title: '关于我',
     p1: '我是 Tuning-Luna，合肥工业大学（HFUT）宣城校区计算机科学（CS）专业的学生。',
     p2: '对技术保持好奇，喜欢探索事物背后的原理，也乐于动手创造一些实用的小东西。编程是我的兴趣，实践是我探索世界的方式，分享则是我记录收获的方式。',
-    focusTitle: '关注的方向',
-    focus: ['Web 全栈', '爬虫与逆向', '机器学习', '开源与学习资料'],
   },
   pageViews: {
     eyebrow: '站点统计',
@@ -102,10 +93,7 @@ export default {
       totalCommits: '提交贡献',
     },
     yearsLabel: '活跃年份',
-    heatmapLabel: '近 12 个月',
     heatmapTitle: '次贡献 · 近 12 个月',
-    legendLess: '少',
-    legendMore: '多',
     tooltipContributions: '次贡献',
     tooltipOn: '',
   },
@@ -134,8 +122,6 @@ export default {
   a11y: {
     theme: '切换颜色主题',
     language: '切换到英文',
-    backToTop: '返回顶部',
-    openExternal: '在新标签页打开',
     repo: '在 GitHub 查看本站源码',
     railProfile: '个人资料',
     railWidgets: '实时组件',

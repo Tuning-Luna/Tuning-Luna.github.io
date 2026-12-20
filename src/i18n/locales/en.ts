@@ -1,9 +1,7 @@
 export default {
   nav: {
     about: 'About',
-    pageViews: 'Page Views',
     projects: 'Projects',
-    nowPlaying: 'Now Playing',
     contact: 'Contact',
     stack: 'Tech Stack',
     activity: 'Activity',
@@ -18,11 +16,6 @@ export default {
     ctaSpotify: 'Spotify',
     ctaBilibili: 'Bilibili',
     ctaBlog: 'Blog',
-    stats: {
-      repos: 'Public repos',
-      stars: 'Total stars',
-      followers: 'Followers',
-    },
   },
   miniPlayer: {
     eyebrow: 'Music',
@@ -44,13 +37,6 @@ export default {
     title: 'About Me',
     p1: "I'm Tuning-Luna, a Computer Science student at Hefei University of Technology (HFUT), XuanCheng campus.",
     p2: "Curious about technology, interested in how things work, and always happy to build something useful. I code for fun, explore ideas through practice, and share what I find along the way.",
-    focusTitle: 'What I focus on', 
-    focus: [
-      'Web Full-stack',
-      'Scraping & Reverse Engineering',
-      'Machine Learning',
-      'Open Source & Study Materials',
-    ],
   },
   pageViews: {
     eyebrow: 'Site Stats',
@@ -115,10 +101,7 @@ export default {
       totalCommits: 'Commits',
     },
     yearsLabel: 'Active years',
-    heatmapLabel: 'Last 12 months',
     heatmapTitle: 'contributions in the last 12 months',
-    legendLess: 'Less',
-    legendMore: 'More',
     tooltipContributions: 'contributions',
     tooltipOn: 'on',
   },
@@ -147,8 +130,6 @@ export default {
   a11y: {
     theme: 'Toggle color theme',
     language: 'Switch language to Chinese',
-    backToTop: 'Back to top',
-    openExternal: 'Opens in a new tab',
     repo: 'View this site on GitHub',
     railProfile: 'Profile',
     railWidgets: 'Live widgets',
