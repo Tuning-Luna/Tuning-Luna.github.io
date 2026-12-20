@@ -44,16 +44,26 @@
     <link rel="stylesheet" href="https://fontsapi.zeoseven.com/442/main/result.css" />
   </noscript>
   <script>
-    // Apply the saved (or default dark / English) preferences before first
-    // paint so the page never flashes light/Chinese — regardless of the
-    // visitor's OS or browser language.
+    // Apply the saved (or default dark) theme and the initial language before
+    // first paint so the page never flashes the wrong theme or locale. The
+    // language rule mirrors detectLanguage() in src/i18n/index.ts: a saved
+    // choice wins, otherwise a zh* browser language gets Chinese and anything
+    // else English.
     (function () {
+      var lang = null
+      try {
+        lang = localStorage.getItem('tuning-luna-lang')
+      } catch (err) {
+        /* ignore storage errors (e.g. private mode) */
+      }
+      if (lang !== 'zh' && lang !== 'en') {
+        lang = (navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en'
+      }
+      document.documentElement.lang = lang
       try {
         var theme = localStorage.getItem('tuning-luna-theme')
         if (theme !== 'light' && theme !== 'dark' && theme !== 'system') theme = 'dark'
         if (theme !== 'system') document.documentElement.setAttribute('data-theme', theme)
-        var lang = localStorage.getItem('tuning-luna-lang')
-        document.documentElement.lang = lang === 'zh' ? 'zh' : 'en'
       } catch (err) {
         /* ignore storage errors (e.g. private mode) */
       }

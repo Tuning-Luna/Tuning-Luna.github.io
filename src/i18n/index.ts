@@ -5,18 +5,21 @@ import zh from './locales/zh'
 
 const STORAGE_KEY = 'tuning-luna-lang'
 
-/** English is the default, regardless of the browser language; respect a
- *  previously saved choice. The user can still switch languages manually. */
+/** A saved choice always wins. On a first visit, follow the browser language
+ *  (any `zh*` tag → Chinese, everything else → English); the user can still
+ *  switch manually. Keep the same rule in the inline <script> in index.html,
+ *  which sets <html lang> before first paint. */
 function detectLanguage(): 'zh' | 'en' {
   if (typeof window === 'undefined') return 'en'
-  let stored: string | null = null
   try {
-    stored = window.localStorage.getItem(STORAGE_KEY)
+    const stored = window.localStorage.getItem(STORAGE_KEY)
+    if (stored === 'zh' || stored === 'en') return stored
   } catch {
-    // localStorage unavailable (blocked, private mode…) — default to English.
+    // localStorage unavailable (blocked, private mode…) — fall through to the
+    // browser language.
   }
-  if (stored === 'zh' || stored === 'en') return stored
-  return 'en'
+  const browser = window.navigator.language?.toLowerCase() ?? ''
+  return browser.startsWith('zh') ? 'zh' : 'en'
 }
 
 const initial = detectLanguage()
