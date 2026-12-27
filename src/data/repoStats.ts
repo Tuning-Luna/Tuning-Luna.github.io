@@ -14,7 +14,7 @@
 import type { RepoStat } from '../types'
 
 /** ISO date this snapshot was retrieved. */
-export const repoStatsDate = '2026-12-20'
+export const repoStatsDate = '2026-12-27'
 
 export const repoStats = {
   'HFUT_XC_Study_Things': { stars: 125, forks: 6, language: 'C++', archived: false },
@@ -26,7 +26,7 @@ export const repoStats = {
   'class-quiz-system': { stars: 1, forks: 0, language: 'C++', archived: false },
   'github-avatar-generator': { stars: 14, forks: 1, language: 'JavaScript', archived: false },
   'hairdressing-member-manger-system': { stars: 0, forks: 1, language: 'Vue', archived: false },
-  'hfut-xc-login-reverse': { stars: 5, forks: 0, language: 'Python', archived: false },
+  'hfut-xc-login-reverse': { stars: 6, forks: 0, language: 'Python', archived: false },
   'kards-decks-collection-scraper': { stars: 12, forks: 0, language: 'Python', archived: false },
   'magic-2024-spring-festival-gala': { stars: 0, forks: 0, language: 'C++', archived: true },
   'movie-recommender': { stars: 0, forks: 0, language: 'Jupyter Notebook', archived: false },

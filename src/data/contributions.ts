@@ -1,6 +1,6 @@
 /**
- * GitHub contribution calendar snapshot (last 12 months, 2025-12-21 → 2026-12-20),
- * retrieved 2026-12-20 via the GraphQL contributionsCollection API
+ * GitHub contribution calendar snapshot (last 12 months, 2025-12-28 → 2026-12-27),
+ * retrieved 2026-12-27 via the GraphQL contributionsCollection API
  * (npm run stats:fetch regenerates it).
  *
  * Weeks are column-major like GitHub's graph: weeks[i] is a Sun-Sat column.
@@ -10,19 +10,10 @@
 import type { ContributionDay } from '../types'
 
 export const contributionCalendar = {
-  retrievedAt: '2026-12-20',
+  retrievedAt: '2026-12-27',
   /** Contributions inside the calendar window. */
-  total: 1214,
+  total: 1432,
   weeks: [
-  [
-    { date: '2025-12-21', count: 2, level: 2 },
-    { date: '2025-12-22', count: 0, level: 0 },
-    { date: '2025-12-23', count: 1, level: 1 },
-    { date: '2025-12-24', count: 1, level: 1 },
-    { date: '2025-12-25', count: 1, level: 1 },
-    { date: '2025-12-26', count: 1, level: 1 },
-    { date: '2025-12-27', count: 1, level: 1 },
-  ],
   [
     { date: '2025-12-28', count: 0, level: 0 },
     { date: '2025-12-29', count: 0, level: 0 },
@@ -414,16 +405,16 @@ export const contributionCalendar = {
     { date: '2026-10-25', count: 3, level: 2 },
     { date: '2026-10-26', count: 0, level: 0 },
     { date: '2026-10-27', count: 1, level: 1 },
-    { date: '2026-10-28', count: 30, level: 4 },
-    { date: '2026-10-29', count: 4, level: 3 },
-    { date: '2026-10-30', count: 10, level: 4 },
-    { date: '2026-10-31', count: 0, level: 0 },
+    { date: '2026-10-28', count: 34, level: 4 },
+    { date: '2026-10-29', count: 13, level: 4 },
+    { date: '2026-10-30', count: 28, level: 4 },
+    { date: '2026-10-31', count: 8, level: 4 },
   ],
   [
-    { date: '2026-11-01', count: 62, level: 4 },
+    { date: '2026-11-01', count: 117, level: 4 },
     { date: '2026-11-02', count: 3, level: 2 },
     { date: '2026-11-03', count: 0, level: 0 },
-    { date: '2026-11-04', count: 0, level: 0 },
+    { date: '2026-11-04', count: 1, level: 1 },
     { date: '2026-11-05', count: 0, level: 0 },
     { date: '2026-11-06', count: 2, level: 2 },
     { date: '2026-11-07', count: 7, level: 4 },
@@ -484,6 +475,15 @@ export const contributionCalendar = {
   ],
   [
     { date: '2026-12-20', count: 17, level: 4 },
+    { date: '2026-12-21', count: 28, level: 4 },
+    { date: '2026-12-22', count: 0, level: 0 },
+    { date: '2026-12-23', count: 15, level: 4 },
+    { date: '2026-12-24', count: 2, level: 2 },
+    { date: '2026-12-25', count: 32, level: 4 },
+    { date: '2026-12-26', count: 1, level: 1 },
+  ],
+  [
+    { date: '2026-12-27', count: 48, level: 4 },
   ],
   ] as ContributionDay[][],
 } as const
